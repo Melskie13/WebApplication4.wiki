@@ -1,2 +1,1 @@
-Issues
-Task
+Issues and Task
